@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Chocolate palette -->
+    <color name="chocolate_dark">#2C1503</color>
+    <color name="chocolate_medium">#6B3A1F</color>
+    <color name="chocolate_light">#F5E6D3</color>
+    <color name="gold">#D4A017</color>
+    <color name="cream">#FFF8F0</color>
+
+    <!-- UI -->
+    <color name="background">#FFF8F0</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="divider">#E8D5C0</color>
+    <color name="text_primary">#1C0A00</color>
+    <color name="text_secondary">#7B5E4A</color>
+
+    <!-- Material theme colors -->
+    <color name="purple_200">#6B3A1F</color>
+    <color name="purple_500">#2C1503</color>
+    <color name="purple_700">#1A0A00</color>
+    <color name="teal_200">#D4A017</color>
+    <color name="teal_700">#A07810</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

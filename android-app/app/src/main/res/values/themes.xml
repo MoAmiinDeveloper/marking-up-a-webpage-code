@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Chocolatiers" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/chocolate_dark</item>
+        <item name="colorPrimaryVariant">@color/chocolate_medium</item>
+        <item name="colorOnPrimary">@color/gold</item>
+        <item name="colorSecondary">@color/gold</item>
+        <item name="colorSecondaryVariant">@color/chocolate_medium</item>
+        <item name="colorOnSecondary">@color/chocolate_dark</item>
+        <item name="android:colorBackground">@color/background</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="android:statusBarColor">@color/chocolate_dark</item>
+        <item name="android:navigationBarColor">@color/chocolate_dark</item>
+    </style>
+
+    <style name="Theme.Chocolatiers.NoActionBar">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+</resources>
